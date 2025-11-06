@@ -1,0 +1,81 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<!-- 无   yishengzhanghao 下2  -->
+<view class="item-box">
+<view class="item-label" >医生账号</view>
+<picker   class="down-item-picker"     bindchange="yishengzhanghaoChange" value="{{yishengzhanghaoIndex}}"  range="{{yishengzhanghaoList}}">
+<view class="down-item-picker-text">
+{{yishengzhanghaoIndex||yishengzhanghaoIndex==0?yishengzhanghaoList[yishengzhanghaoIndex]:"请选择医生账号"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<!-- 随 -->
+
+<view class="item-label">医生姓名</view>
+<input  class="item-input" type="text"   placeholder="医生姓名" model:value="{{yishengxingming}}" />
+</view>
+<view class="item-box">
+<!-- 随 -->
+
+<view class="item-label">联系电话</view>
+<input  class="item-input" type="text"   placeholder="联系电话" model:value="{{lianxidianhua}}" />
+</view>
+<view class="item-box"    bindtap="uploadzhaopian">
+<view   class="item-label">照片</view>
+<image  src="{{zhaopianPath?zhaopianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label">科室</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.keshi==true}}"  placeholder="科室" model:value="{{keshi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">可约时间</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.keyueshijian==true}}"  placeholder="可约时间" model:value="{{keyueshijian}}" />
+</view>
+<view class="item-box">
+<view class="item-label">挂号费</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.guahaofei==true}}"  placeholder="挂号费" model:value="{{guahaofei}}" />
+</view>
+<view class="item-box">
+<view class="item-label">可挂号人数</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.renshu==true}}"  placeholder="可挂号人数" model:value="{{renshu}}" />
+</view>
+<view class="item-box">
+<view class="item-label">收藏数量</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+</view>
+
+<view class="item-box">
+<view class="item-label">收藏数量</view>
+<input  class="item-input" type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+</view>
+
+
+<view class="item-box"  >
+<view class="item-label">简介</view>
+
+<textarea model:value="{{jianjie}}" placeholder="简介"     data-info="{{jianjie}}" maxlength="300" id="jianjie"></textarea>
+</view>
+
+</view>
+
+
+<view class="btn-box">
+
+
+
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

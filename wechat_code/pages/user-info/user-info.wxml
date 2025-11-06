@@ -1,0 +1,148 @@
+<view class="register-container">
+<view class="content">
+<view class="userInfo-from">
+    <!-- yishengzhanghao，普,去  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='yisheng'}}"  >
+        <view class="item-label">医生账号</view>
+        <input  class="item-input" type="text"    disabled="true" placeholder="医生账号" model:value="{{yishengzhanghao}}" />
+    </view>
+    <!-- yishengxingming，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='yisheng'}}"  >
+        <view class="item-label">医生姓名</view>
+        <input  class="item-input" type="text"    placeholder="医生姓名" model:value="{{yishengxingming}}" />
+    </view>
+    <view class="item-box" wx:if="{{tableName=='yisheng'}}" >
+        <view  class="item-label"   bindtap="zhaopianTap"  >照片</view>
+        <image class="item-img"   bindtap="zhaopianTap"   src="{{tempPathzhaopian}}" mode="aspectFill"></image>
+    </view>
+    <view class="item-box" wx:if="{{tableName=='yisheng'}}">
+        <text   class="item-label"  >性别</text>
+        <picker   class="down-item-picker" mode="selector" range="{{xingbieList}}" value="{{xingbieIndex}}" bindchange="xingbieChange">
+            <view class="down-item-picker-text">{{xingbieList[xingbieIndex]}}</view>
+        </picker>
+    </view>
+    <!-- lianxidianhua，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='yisheng'}}"  >
+        <view class="item-label">联系电话</view>
+        <input  class="item-input" type="text"    placeholder="联系电话" model:value="{{lianxidianhua}}" />
+    </view>
+    <!-- shanzhanglingyu，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='yisheng'}}"  >
+        <view class="item-label">擅长领域</view>
+        <input  class="item-input" type="text"    placeholder="擅长领域" model:value="{{shanzhanglingyu}}" />
+    </view>
+    <!-- keshi，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='yisheng'}}"  >
+        <view class="item-label">科室</view>
+        <input  class="item-input" type="text"    placeholder="科室" model:value="{{keshi}}" />
+    </view>
+    <!-- zhicheng，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='yisheng'}}"  >
+        <view class="item-label">职称</view>
+        <input  class="item-input" type="text"    placeholder="职称" model:value="{{zhicheng}}" />
+    </view>
+    <!-- huanzhezhanghao，普,去  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='huanzhe'}}"  >
+        <view class="item-label">患者账号</view>
+        <input  class="item-input" type="text"    disabled="true" placeholder="患者账号" model:value="{{huanzhezhanghao}}" />
+    </view>
+    <!-- huanzhexingming，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='huanzhe'}}"  >
+        <view class="item-label">患者姓名</view>
+        <input  class="item-input" type="text"    placeholder="患者姓名" model:value="{{huanzhexingming}}" />
+    </view>
+    <view class="item-box" wx:if="{{tableName=='huanzhe'}}" >
+        <view  class="item-label"   bindtap="touxiangTap"  >头像</view>
+        <image class="item-img"   bindtap="touxiangTap"   src="{{tempPathtouxiang}}" mode="aspectFill"></image>
+    </view>
+    <view class="item-box" wx:if="{{tableName=='huanzhe'}}">
+        <text   class="item-label"  >性别</text>
+        <picker   class="down-item-picker" mode="selector" range="{{xingbieList}}" value="{{xingbieIndex}}" bindchange="xingbieChange">
+            <view class="down-item-picker-text">{{xingbieList[xingbieIndex]}}</view>
+        </picker>
+    </view>
+    <!-- shoujihaoma，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='huanzhe'}}"  >
+        <view class="item-label">手机号码</view>
+        <input  class="item-input" type="text"    placeholder="手机号码" model:value="{{shoujihaoma}}" />
+    </view>
+    <!-- nianling，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='huanzhe'}}"  >
+        <view class="item-label">年龄</view>
+        <input  class="item-input" type="text"    placeholder="年龄" model:value="{{nianling}}" />
+    </view>
+    <!-- peizhenyuanzhanghao，普,去  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='peizhenyuan'}}"  >
+        <view class="item-label">陪诊员账号</view>
+        <input  class="item-input" type="text"    disabled="true" placeholder="陪诊员账号" model:value="{{peizhenyuanzhanghao}}" />
+    </view>
+    <!-- peizhenyuanxingming，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='peizhenyuan'}}"  >
+        <view class="item-label">陪诊员姓名</view>
+        <input  class="item-input" type="text"    placeholder="陪诊员姓名" model:value="{{peizhenyuanxingming}}" />
+    </view>
+    <view class="item-box" wx:if="{{tableName=='peizhenyuan'}}" >
+        <view  class="item-label"   bindtap="zhaopianTap"  >照片</view>
+        <image class="item-img"   bindtap="zhaopianTap"   src="{{tempPathzhaopian}}" mode="aspectFill"></image>
+    </view>
+    <!-- zhiweileixing，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='peizhenyuan'}}"  >
+        <view class="item-label">职位类型</view>
+        <input  class="item-input" type="text"    placeholder="职位类型" model:value="{{zhiweileixing}}" />
+    </view>
+    <view class="item-box" wx:if="{{tableName=='peizhenyuan'}}">
+        <text   class="item-label"  >性别</text>
+        <picker   class="down-item-picker" mode="selector" range="{{xingbieList}}" value="{{xingbieIndex}}" bindchange="xingbieChange">
+            <view class="down-item-picker-text">{{xingbieList[xingbieIndex]}}</view>
+        </picker>
+    </view>
+    <!-- lianxidianhua，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='peizhenyuan'}}"  >
+        <view class="item-label">联系电话</view>
+        <input  class="item-input" type="text"    placeholder="联系电话" model:value="{{lianxidianhua}}" />
+    </view>
+    <!-- storeupnum，普,$column.unique  -->
+
+
+    <view class="item-box" wx:if="{{tableName=='peizhenyuan'}}"  >
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input" type="text"    placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+<view class="btn-box">
+    <button class="save-btn" bindtap="saveTap">保存</button>
+    <button class="quite-btn" bindtap="quitTap">退出登录</button>
+
+</view>
+
+</view>
+
+</view>
+</view>

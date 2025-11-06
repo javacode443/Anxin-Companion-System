@@ -1,0 +1,58 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">患者账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.huanzhezhanghao==true}}"  placeholder="患者账号" model:value="{{huanzhezhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">患者密码</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.huanzhemima==true}}"  placeholder="患者密码" model:value="{{huanzhemima}}" />
+</view>
+<view class="item-box">
+<view class="item-label">患者姓名</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.huanzhexingming==true}}"  placeholder="患者姓名" model:value="{{huanzhexingming}}" />
+</view>
+<view class="item-box"    bindtap="uploadtouxiang">
+<view   class="item-label">头像</view>
+<image  src="{{touxiangPath?touxiangPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label" >性别</view>
+<picker   class="down-item-picker"     bindchange="xingbieChange" value="{{xingbieIndex}}"  range="{{xingbieList}}">
+<view class="down-item-picker-text">
+{{xingbieIndex||xingbieIndex==0?xingbieList[xingbieIndex]:"请选择性别"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label">手机号码</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.shoujihaoma==true}}"  placeholder="手机号码" model:value="{{shoujihaoma}}" />
+</view>
+<view class="item-box">
+<view class="item-label">年龄</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.nianling==true}}"  placeholder="年龄" model:value="{{nianling}}" />
+</view>
+
+
+
+</view>
+
+
+<view class="btn-box">
+
+
+
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

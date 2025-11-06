@@ -1,0 +1,50 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+<view class="detail-box">
+
+<view class="detail-item-box" >
+<view class="detail-item-label">陪诊等级：</view>
+<view class="detail-item-text">{{detailList.peizhendengji}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">陪诊费用：</view>
+<view class="detail-item-text">{{detailList.peizhenfeiyong}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

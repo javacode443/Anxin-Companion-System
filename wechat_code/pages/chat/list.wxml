@@ -1,0 +1,35 @@
+<view class="chat-container">
+    <scroll-view class="conversation" scroll-y="true" scroll-into-view="{{currentIndex}}">
+        <view id="{{'i'+index}}" wx:for="{{chatHistory}}" wx:key="{{index}}">
+            <view wx:if="{{item.adminid!= null}}" class="counterpart">
+                <image class="avatar" src="../../static/login.png" mode="aspectFill" />
+                <view class="information">{{item.reply}}
+                    <view class="left"></view>
+                </view>
+            </view>
+
+            <view wx:else="" class="myself">
+                <view class="myself-information">
+                    <rich-text nodes="{{item.ask}}"></rich-text>
+                    <view class="right"></view>
+                </view>
+
+                <image class="my-avatar" src="../../static/beauty.png" mode="aspectFill" />
+            </view>
+        </view>
+
+    </scroll-view>
+    <view class="send">
+        <view style="display: flex; min-height: 8vh;justify-content: space-between; align-items: center; ">
+            <image src="../../static/jiahao.png" mode="aspectFill" bind:tap="addTap" class="jiahao" />
+            <input type="text" model:value="{{content}}" style="color: black;" />
+            <view class="sendBtn" bind:tap="sendTap">发送</view>
+        </view>
+        <view wx:if="{{isShow}}" style="height: 14vh; display: flex;justify-content:space-around;flex-direction: column;">
+            <view class="select-file" bind:tap="selectFileTap">选择文件</view>
+            <view class="service" bindtap="intelligentService">{{serviceText}}</view>
+
+        </view>
+
+    </view>
+</view>

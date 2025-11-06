@@ -1,0 +1,83 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">陪诊员账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.peizhenyuanzhanghao==true}}"  placeholder="陪诊员账号" model:value="{{peizhenyuanzhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">陪诊员姓名</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.peizhenyuanxingming==true}}"  placeholder="陪诊员姓名" model:value="{{peizhenyuanxingming}}" />
+</view>
+<view class="item-box">
+<view class="item-label">职位类型</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.zhiweileixing==true}}"  placeholder="职位类型" model:value="{{zhiweileixing}}" />
+</view>
+<view class="item-box">
+<view class="item-label">患者账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.huanzhezhanghao==true}}"  placeholder="患者账号" model:value="{{huanzhezhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">患者姓名</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.huanzhexingming==true}}"  placeholder="患者姓名" model:value="{{huanzhexingming}}" />
+</view>
+<!-- 无   peizhendengji 下2  -->
+<view class="item-box">
+<view class="item-label" >陪诊等级</view>
+<picker   class="down-item-picker"     bindchange="peizhendengjiChange" value="{{peizhendengjiIndex}}"  range="{{peizhendengjiList}}">
+<view class="down-item-picker-text">
+{{peizhendengjiIndex||peizhendengjiIndex==0?peizhendengjiList[peizhendengjiIndex]:"请选择陪诊等级"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<!-- 随 -->
+
+<view class="item-label">陪诊费用</view>
+<input  class="item-input" type="text"  disabled="true"  placeholder="陪诊费用" model:value="{{peizhenfeiyong}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label">预约时间</view>
+<view class="down-item-picker"  bindtap="onyuyueshijianTap">
+<view class="down-item-picker-text">         {{yuyueshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showyuyueshijian}}" bind:dateHandler="yuyueshijianTap"></com-date>
+<view class="item-box"  >
+<view class="item-label">提交时间</view>
+<view class="down-item-picker"  bindtap="ontijiaoshijianTap">
+<view class="down-item-picker-text">         {{tijiaoshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showtijiaoshijian}}" bind:dateHandler="tijiaoshijianTap"></com-date>
+
+<view class="item-box">
+<view class="item-label">是否审核</view>
+<input  class="item-input" type="text"  disabled="{{ro.sfsh==true}}"  placeholder="是否审核" model:value="{{sfsh}}" />
+</view>
+<view class="item-box">
+<view class="item-label">是否支付</view>
+<input  class="item-input" type="text"  disabled="{{ro.ispay==true}}"  placeholder="是否支付" model:value="{{ispay}}" />
+</view>
+
+
+</view>
+
+
+<view class="btn-box">
+
+
+
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

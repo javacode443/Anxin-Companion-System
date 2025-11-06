@@ -1,0 +1,68 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">医生账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yishengzhanghao==true}}"  placeholder="医生账号" model:value="{{yishengzhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">医生密码</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yishengmima==true}}"  placeholder="医生密码" model:value="{{yishengmima}}" />
+</view>
+<view class="item-box">
+<view class="item-label">医生姓名</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yishengxingming==true}}"  placeholder="医生姓名" model:value="{{yishengxingming}}" />
+</view>
+<view class="item-box"    bindtap="uploadzhaopian">
+<view   class="item-label">照片</view>
+<image  src="{{zhaopianPath?zhaopianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label" >性别</view>
+<picker   class="down-item-picker"     bindchange="xingbieChange" value="{{xingbieIndex}}"  range="{{xingbieList}}">
+<view class="down-item-picker-text">
+{{xingbieIndex||xingbieIndex==0?xingbieList[xingbieIndex]:"请选择性别"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label">联系电话</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.lianxidianhua==true}}"  placeholder="联系电话" model:value="{{lianxidianhua}}" />
+</view>
+<view class="item-box">
+<view class="item-label">擅长领域</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.shanzhanglingyu==true}}"  placeholder="擅长领域" model:value="{{shanzhanglingyu}}" />
+</view>
+<view class="item-box">
+<view class="item-label">科室</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.keshi==true}}"  placeholder="科室" model:value="{{keshi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">职称</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.zhicheng==true}}"  placeholder="职称" model:value="{{zhicheng}}" />
+</view>
+
+
+
+</view>
+
+
+<view class="btn-box">
+
+
+
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

@@ -1,0 +1,81 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">预约编号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yuyuebianhao==true}}"  placeholder="预约编号" model:value="{{yuyuebianhao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">医生账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yishengzhanghao==true}}"  placeholder="医生账号" model:value="{{yishengzhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">医生姓名</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yishengxingming==true}}"  placeholder="医生姓名" model:value="{{yishengxingming}}" />
+</view>
+<view class="item-box">
+<view class="item-label">科室</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.keshi==true}}"  placeholder="科室" model:value="{{keshi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">挂号费</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.guahaofei==true}}"  placeholder="挂号费" model:value="{{guahaofei}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label">预约时间</view>
+<view class="down-item-picker"  bindtap="onyuyueshijianTap">
+<view class="down-item-picker-text">         {{yuyueshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showyuyueshijian}}" bind:dateHandler="yuyueshijianTap"></com-date>
+<view class="item-box">
+<view class="item-label">患者账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.huanzhezhanghao==true}}"  placeholder="患者账号" model:value="{{huanzhezhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">患者姓名</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.huanzhexingming==true}}"  placeholder="患者姓名" model:value="{{huanzhexingming}}" />
+</view>
+<view class="item-box">
+<view class="item-label">既往病史</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.jiwangbingshi==true}}"  placeholder="既往病史" model:value="{{jiwangbingshi}}" />
+</view>
+
+<view class="item-box">
+<view class="item-label">可挂号人数</view>
+<input  class="item-input" type="text"  disabled="true"  placeholder="可挂号人数" model:value="{{renshu}}" />
+</view>
+<view class="item-box">
+<view class="item-label">是否支付</view>
+<input  class="item-input" type="text"  disabled="{{ro.ispay==true}}"  placeholder="是否支付" model:value="{{ispay}}" />
+</view>
+<view class="item-box">
+<view class="item-label">是否审核</view>
+<input  class="item-input" type="text"  disabled="{{ro.sfsh==true}}"  placeholder="是否审核" model:value="{{sfsh}}" />
+</view>
+
+
+<com-edit></com-edit>
+</view>
+
+
+<view class="btn-box">
+
+
+
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

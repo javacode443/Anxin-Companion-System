@@ -1,0 +1,67 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">陪诊员账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.peizhenyuanzhanghao==true}}"  placeholder="陪诊员账号" model:value="{{peizhenyuanzhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">登录密码</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.denglumima==true}}"  placeholder="登录密码" model:value="{{denglumima}}" />
+</view>
+<view class="item-box">
+<view class="item-label">陪诊员姓名</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.peizhenyuanxingming==true}}"  placeholder="陪诊员姓名" model:value="{{peizhenyuanxingming}}" />
+</view>
+<view class="item-box"    bindtap="uploadzhaopian">
+<view   class="item-label">照片</view>
+<image  src="{{zhaopianPath?zhaopianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label">职位类型</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.zhiweileixing==true}}"  placeholder="职位类型" model:value="{{zhiweileixing}}" />
+</view>
+<view class="item-box">
+<view class="item-label" >性别</view>
+<picker   class="down-item-picker"     bindchange="xingbieChange" value="{{xingbieIndex}}"  range="{{xingbieList}}">
+<view class="down-item-picker-text">
+{{xingbieIndex||xingbieIndex==0?xingbieList[xingbieIndex]:"请选择性别"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label">联系电话</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.lianxidianhua==true}}"  placeholder="联系电话" model:value="{{lianxidianhua}}" />
+</view>
+<view class="item-box">
+<view class="item-label">收藏数量</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+</view>
+
+<view class="item-box">
+<view class="item-label">收藏数量</view>
+<input  class="item-input" type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+</view>
+
+
+</view>
+
+
+<view class="btn-box">
+
+
+
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

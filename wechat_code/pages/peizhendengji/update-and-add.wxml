@@ -1,0 +1,31 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">陪诊等级</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.peizhendengji==true}}"  placeholder="陪诊等级" model:value="{{peizhendengji}}" />
+</view>
+<view class="item-box">
+<view class="item-label">陪诊费用</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.peizhenfeiyong==true}}"  placeholder="陪诊费用" model:value="{{peizhenfeiyong}}" />
+</view>
+
+
+
+</view>
+
+
+<view class="btn-box">
+
+
+
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>
